@@ -1,6 +1,6 @@
 # Capacita e stato
 
-Aggiornamento18novembre2026. VERIFICATO significa osservato nel perimetro dichiarato; NON MISURATO non significa funzionante o fallito.
+Aggiornamento 29 novembre 2026 (righe modello); resto 18 novembre 2026. VERIFICATO significa osservato nel perimetro dichiarato; NON MISURATO non significa funzionante o fallito.
 
 | Area | Stato | Limite |
 |---|---|---|
@@ -13,7 +13,11 @@ Aggiornamento18novembre2026. VERIFICATO significa osservato nel perimetro dichia
 | Riuso di metodi | Nuovi metodi non JSON: 2/2 acquisiti, 1/2 riqualificati | Efficienza INCONCLUSIVO; generalizzazione NON MISURATA |
 | Autonomia generale24/7 | Da completare | Nessuna affidabilita prolungata dichiarata |
 | GUI e distribuzione finale | Da completare | Obiettivo PC/server,non universalita certificata |
-| Nuovo modello generalista proprietario | Non addestrato | Componenti appresi ancora da costruire |
+| Nuovo modello generalista proprietario | Non addestrato | Si parte da un modello pubblico gia addestrato (Qwen3.5-4B) |
+| Modello che impara documenti nuovi (memoria) | VERIFICATO su esame fresco: 26/50 contro 2/50 della base | Documenti inventati, 10 casi per tipo; documenti reali NON MISURATI |
+| Router: unire due fatti | VERIFICATO su esame fresco: 5/10 (prima 0/10) | Somme e confronti semplici |
+| Router: dire "non lo so" | FALLITO al primo esame: 6/10, richiesto 8/10; zero false astensioni | Soglia corretta su dati di studio, nuovo esame in corso |
+| Capacita generali dopo la modifica | VERIFICATO sul test interno: 44/50 prima e dopo | Test pubblici del modello modificato NON MISURATI |
 
 La precedente campagna3/4 resta FALLITA. Nuovi compiti4/4 non dimostrano un miglioramento percentuale confrontabile. Il conteggio interno648testLinux0failure0error1skip e Pyright14file0error riguarda verifiche tecniche,non la qualita generale dell'AI. Dopo la suite,solo annotazioni/cast senza effetto operativo,verificati con confronto strutturale e9test mirati;nessuna seconda suite completa.
 
@@ -27,7 +31,7 @@ Dopo quella campagna, il prototipo ha acquisito e riapplicato ricette parametric
 
 **VERIFICATO offline con attori controllati:** 13 nuovi controlli; suite finale 665 test, 664 passati, 0 fallimenti, 0 errori, 1 skip motivato. Revisione separata di Code e correzione dei rilievi. Questo era il limite della prova offline. La successiva prova reale descritta sotto ha osservato acquisizione e riuso di un metodo; generalizzazione e beneficio causale rimangono NON MISURATI. La campagna reale 4/4 e i suoi grafici restano invariati.
 
-## Nuova prova reale: un metodo imparato e riusato â€” 18 novembre 2026
+## Nuova prova reale: un metodo imparato e riusato — 18 novembre 2026
 
 **VERIFICATO in una prova controllata: 2 progetti su 2, 14 test finali passati.**
 
@@ -48,7 +52,7 @@ Modello locale reale, ricerca su documentazione ufficiale, embedding reali e ver
 
 Prova su Unraid: almeno 18,57 GiB di RAM host disponibili, 2,08 GiB di VRAM libera, temperatura GPU massima 66,56 C nei campioni delle missioni. Valori dell'host, non consumo esclusivo del prodotto. Windows usato per orchestrazione leggera; nessuna inferenza o suite completa Windows. [Dati selezionati](../results/metodi-2026-11-18.json).
 
-## Nuova prova non JSON: XML e copia di directory â€” 18 novembre 2026
+## Nuova prova non JSON: XML e copia di directory — 18 novembre 2026
 
 **Candidati: 6/6 passano i test finali separati (48 test). Nuovi metodi qualificati: 2/2. Riuso completo: 1/2. Efficienza: INCONCLUSIVO.**
 

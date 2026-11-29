@@ -8,4 +8,15 @@ Nessuna percentuale di completamento o data finale inventata.
 4. Consolidare recupero degli errori,autonomia prolungata e gestione delle risorse.
 5. Completare interfaccia,profili PC/server e distribuzione del prodotto.
 
+Modello che impara (dal 27 novembre 2026), tappe fisse misurate una alla volta:
+
+- T1 memoria dei documenti nel modello: passata su esame fresco.
+- T2 router con "non lo so" e unione di due fatti: composizione passata, astensione in correzione.
+- T3 esperti che nascono per argomento.
+- T4 assimilazione.
+- T5 motivazione ed evoluzione.
+- T6 cervello completo.
+
+Obiettivo del modello: il cliente inserisce i suoi documenti e il modello li impara e si evolve, prima dai documenti, poi dalla ricerca web.
+
 Obiettivo:un sistema flessibile che cerca,crea,verifica,corregge e riusa esperienze. AGI,coscienza o superiorita rispetto ad altri sistemi non sono risultati dimostrati.

@@ -1,0 +1,91 @@
+{
+  "aggiornamento": "2026-11-29",
+  "modello_base": {
+    "nome": "Qwen3.5-4B",
+    "licenza": "Apache-2.0",
+    "precisione": "4 bit",
+    "pesi_originali": "invariati"
+  },
+  "prova": "Documenti con nomi e fatti inventati mai visti; 50 domande (10 per tipo); una corsa per esame; ogni esame usato una sola volta.",
+  "esami": {
+    "esame-A": {
+      "base": {
+        "totale": 2,
+        "diretto": 0,
+        "parafrasi": 0,
+        "altra_lingua": 0,
+        "composizione": 2,
+        "non_lo_so": 0
+      },
+      "memoria": {
+        "totale": 26,
+        "diretto": 10,
+        "parafrasi": 6,
+        "altra_lingua": 8,
+        "composizione": 2,
+        "non_lo_so": 0
+      }
+    },
+    "esame-B": {
+      "memoria": {
+        "totale": 23,
+        "diretto": 10,
+        "parafrasi": 6,
+        "altra_lingua": 7,
+        "composizione": 0,
+        "non_lo_so": 0
+      },
+      "memoria_router": {
+        "totale": 34,
+        "diretto": 10,
+        "parafrasi": 6,
+        "altra_lingua": 7,
+        "composizione": 5,
+        "non_lo_so": 6,
+        "false_astensioni": 0
+      }
+    }
+  },
+  "test_generale_interno": {
+    "base": 44,
+    "memoria_router": 44,
+    "su": 50,
+    "nota": "nessun calo"
+  },
+  "stato": {
+    "memoria": "VERIFICATO (criterio passato su esame fresco)",
+    "router": "FALLITO al primo esame: 'non lo so' 6/10 contro 8/10 richiesti; composizione 5/10 passata. Nuovo esame fresco in corso.",
+    "documenti_reali": "NON MISURATO"
+  },
+  "riferimenti_pubblici": {
+    "fonte_produttore": "https://huggingface.co/Qwen/Qwen3.5-4B",
+    "fonte_indipendente": "https://artificialanalysis.ai/articles/qwen3-5-small-models",
+    "nota": "Numeri pubblicati da terzi, non rifatti da noi. Il nostro modello non e misurato su questi test; i pesi originali sono invariati.",
+    "MMLU-Pro": {
+      "Qwen3-Next-80B-A3B": 82.7,
+      "Qwen3.5-9B": 82.5,
+      "Qwen3-30B-A3B-2507": 80.9,
+      "GPT-OSS-120B": 80.8,
+      "Qwen3.5-4B": 79.1,
+      "GPT-OSS-20B": 74.8
+    },
+    "GPQA Diamond": {
+      "Qwen3.5-9B": 81.7,
+      "GPT-OSS-120B": 80.1,
+      "Qwen3-Next-80B-A3B": 77.2,
+      "Qwen3.5-4B": 76.2,
+      "Qwen3-30B-A3B-2507": 73.4,
+      "GPT-OSS-20B": 71.5
+    },
+    "Intelligence Index": {
+      "Qwen3.5-9B": 32,
+      "Qwen3.5-4B": 27,
+      "Qwen3 4B 2507": 18,
+      "Qwen3 VL 8B": 17,
+      "Qwen3.5-2B": 16,
+      "Falcon-H1R-7B": 16,
+      "Nemotron Nano 9B V2": 15,
+      "Qwen3.5-0.8B": 9
+    }
+  }
+}

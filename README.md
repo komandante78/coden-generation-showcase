@@ -7,14 +7,48 @@
 
 Un progetto AI in sviluppo per cercare informazioni, creare soluzioni, verificarle e conservare esperienze.
 
-**Prototipo proprietario Â· Sviluppo privato Â· Vetrina pubblica**
+**Prototipo proprietario · Sviluppo privato · Vetrina pubblica**
 
-[Capacita e stato](docs/STATO.md) Â· [Tecnologie](docs/TECNOLOGIE.md) Â· [Risultati e metodo](docs/METODOLOGIA.md) Â· [Roadmap](docs/ROADMAP.md)
+[Modello che impara](#novita--29-novembre-2026-un-modello-che-impara-i-documenti-del-cliente) · [Capacita e stato](docs/STATO.md) · [Tecnologie](docs/TECNOLOGIE.md) · [Risultati e metodo](docs/METODOLOGIA.md) · [Roadmap](docs/ROADMAP.md)
 </div>
 
 ## Cosa vuole diventare
 
 Un ambiente di lavoro per PC e server che comprende un obiettivo, organizza il lavoro, cerca informazioni, crea, verifica e corregge entro i limiti scelti dall'utente. Modelli e risorse devono essere sostituibili in base al dispositivo e alle esigenze. L'obiettivo comprende memoria di progetto e riuso delle esperienze, oltre la cronologia di una chat.
+
+## Novita — 29 novembre 2026: un modello che impara i documenti del cliente
+
+**Obiettivo.** Il cliente inserisce i suoi documenti e il modello li impara: li ricorda, li collega, dice quando una risposta non c'e, e migliora man mano che riceve documenti nuovi. Prima dai documenti, poi dalla ricerca web, fino a evolversi da solo.
+
+**Come funziona, in breve.**
+
+1. Si parte da un modello piccolo gia addestrato e pubblico: **Qwen3.5-4B** (4 miliardi di parametri, licenza Apache 2.0), compresso a 4 bit per girare su una sola GPU da 12 GB.
+2. Il modello legge i documenti una volta. La nostra tecnologia scrive dentro la rete una **memoria nuova** con quei fatti, in pochi minuti, senza un addestramento lungo e senza toccare i pesi originali.
+3. Quando arriva una domanda, un **router** dentro il modello decide se la risposta sta nei documenti studiati. Se c'e, la memoria la fornisce. Se servono due fatti, li prende entrambi e li unisce. Se non c'e, il modello dice **"non lo so"** invece di inventare.
+4. Il resto delle capacita del modello resta com'era: sul test generale interno il punteggio resta 44/50 prima e dopo.
+
+Le tappe sono fisse: memoria dei documenti, router con "non lo so", esperti che nascono per argomento, assimilazione, motivazione ed evoluzione, cervello completo. Ogni tappa cambia il modello ed e misurata prima di passare alla successiva. Dettagli di metodo, formule e codice restano privati.
+
+**Risultati misurati** (documenti con nomi e fatti inventati mai visti, 50 domande, una corsa per esame, ogni esame usato una sola volta):
+
+![Imparare documenti nuovi](assets/modello-memoria.svg)
+
+| Esame | Modello | Risposte giuste | Stato |
+|---|---|---:|---|
+| A | Qwen3.5-4B da solo | 2/50 | riferimento |
+| A | + memoria dei documenti | 26/50 | VERIFICATO, criterio passato |
+| B | + memoria | 23/50 | riferimento dello stesso esame |
+| B | + memoria + router | 34/50 | composizione 5/10 passata; "non lo so" 6/10 FALLITO (richiesto 8/10) |
+
+![Cosa aggiunge il router](assets/modello-tipi.svg)
+
+Il router non ha tolto nessuna risposta giusta e non ha mai detto "non lo so" su una domanda che aveva risposta. La soglia di "non lo so" era troppo prudente: e stata corretta usando solo i dati di studio, e un nuovo esame mai visto e in corso. Fino al suo esito il router resta **non promosso**.
+
+**Confronto con altri modelli.** Il nostro modello parte dalla base piu forte nella sua dimensione. I numeri sotto sono pubblicati da terzi per la base: il nostro modello non e misurato su questi test pubblici.
+
+![La base contro modelli piu grandi](assets/modello-confronto.svg)
+
+**Limiti:** documenti di prova inventati, 10 casi per tipo di domanda; documenti reali di un cliente NON MISURATI. Nessun confronto diretto con altri modelli sulla stessa prova di memoria. [Dati selezionati](results/modello-2026-11-29.json).
 
 ## Cosa funziona oggi
 
@@ -37,7 +71,7 @@ Il motore propone una ricetta memorizzata quando riconosce le condizioni nel cod
 
 [Dati della prova](results/riuso-contestuale-2026-11-18.json).
 
-## Nuova prova non JSON: XML e copia di directory â€” 18 novembre 2026
+## Nuova prova non JSON: XML e copia di directory — 18 novembre 2026
 
 **Candidati: 6/6 passano i test finali separati (48 test). Nuovi metodi qualificati: 2/2. Riuso completo: 1/2. Efficienza: INCONCLUSIVO.**
 
@@ -60,7 +94,7 @@ Prove pesanti solo su Unraid. Nei campioni: almeno 21.27 GiB RAM host disponibil
 
 **Limiti:** integrazione piu ampia, ma il metodo supportato resta una trasformazione parametrica circoscritta. Due coppie descrittive non dimostrano un vantaggio generale. Nessun addestramento dei pesi o AGI. Prove precedenti e risultati negativi restano conservati. [Dati selezionati e tutti i costi](results/confronto-metodi-2026-11-18.json).
 
-## Prova precedente: un metodo JSON imparato e riusato â€” 18 novembre 2026
+## Prova precedente: un metodo JSON imparato e riusato — 18 novembre 2026
 
 **VERIFICATO in una prova controllata: 2 progetti su 2, 14 test finali passati.**
 
@@ -81,7 +115,7 @@ Modello locale reale, ricerca su documentazione ufficiale, embedding reali e ver
 
 Prova su Unraid: almeno 18,57 GiB di RAM host disponibili, 2,08 GiB di VRAM libera, temperatura GPU massima 66,56 C nei campioni delle missioni. Valori dell'host, non consumo esclusivo del prodotto. Windows usato per orchestrazione leggera; nessuna inferenza o suite completa Windows. [Dati selezionati](results/metodi-2026-11-18.json).
 
-## Campagna precedente di creazione, riparazione e ripresa â€” 18 novembre 2026
+## Campagna precedente di creazione, riparazione e ripresa — 18 novembre 2026
 
 **4 missioni su 4 hanno raggiunto i criteri congelati.** Il valutatore separato ha eseguito 17 test di accettazione, tutti passati.
 
@@ -138,4 +172,4 @@ Questa e una vetrina documentale: **non contiene il codice del prodotto, modelli
 
 Le evidenze originali sono conservate privatamente. Pubblichiamo [riepiloghi e dati selezionati](results/campagna-2026-11-18.json), [dati delle missioni](results/missioni-2026-11-18.csv) e [serie delle risorse](results/risorse-2026-11-18.csv). I risultati pubblici non costituiscono una riproduzione indipendente del software privato. Dopo la campagna sono stati corretti altri rilievi del circuito di recupero e della ripresa: 652 test offline passati (uno skip) e rilettura Code senza nuovi blocchi individuati nel delta. Gli stessi sorgenti Python del blocco offline a 665 test sono stati poi usati nella nuova prova reale di acquisizione e riuso. Nessuna release finale e dichiarata.
 
-Aggiornamento: 18 novembre 2026.
+Aggiornamento: 29 novembre 2026.
