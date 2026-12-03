@@ -17,7 +17,8 @@ Aggiornamento 3 dicembre 2026 (righe router e documento giusto); 29 novembre 202
 | Modello che impara documenti nuovi (memoria) | VERIFICATO su esame fresco: 26/50 contro 2/50 della base | Documenti inventati, 10 casi per tipo; documenti reali NON MISURATI |
 | Router: unire due fatti | VERIFICATO su esame fresco: 5/10 (prima 0/10) | Somme e confronti semplici |
 | Router: dire "non lo so" | FALLITO al primo esame (6/10); VERIFICATO sull'esame D: 9/10, zero false astensioni, totale 38/50 contro 23/50 | Esame C non completato (NON MISURATO); unire due fatti usa ancora passi guidati esterni |
-| Trovare il documento giusto | VERIFICATO su esame nuovo: 327/348 al primo colpo contro 153/348 del riferimento | Nome nella domanda indicato al sistema; trovarlo da solo in prova; documenti inventati |
+| Trovare il documento giusto | VERIFICATO su esame nuovo: 327/348 al primo colpo contro 153/348 del riferimento | Nome nella domanda indicato al sistema; documenti inventati |
+| Riconoscere da solo di chi si parla | VERIFICATO su un secondo esame nuovo: 504/504 riconosciuti; documento giusto 335/348 contro 165/348 del riferimento | Nome dei documenti dichiarato all'ingresso in memoria; documenti inventati |
 | Capacita generali dopo la modifica | VERIFICATO sul test interno: 44/50 prima e dopo | Test pubblici del modello modificato NON MISURATI |
 
 La precedente campagna3/4 resta FALLITA. Nuovi compiti4/4 non dimostrano un miglioramento percentuale confrontabile. Il conteggio interno648testLinux0failure0error1skip e Pyright14file0error riguarda verifiche tecniche,non la qualita generale dell'AI. Dopo la suite,solo annotazioni/cast senza effetto operativo,verificati con confronto strutturale e9test mirati;nessuna seconda suite completa.

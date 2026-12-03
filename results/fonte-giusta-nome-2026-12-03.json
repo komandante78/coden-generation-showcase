@@ -1,0 +1,51 @@
+{
+  "aggiornamento": "2026-12-03",
+  "capacita": "Trovare il documento giusto capendo da solo di chi parla la domanda",
+  "modello_base": {
+    "nome": "Qwen3.5-4B",
+    "precisione": "4 bit",
+    "pesi_originali": "invariati"
+  },
+  "prova": "Secondo esame nuovo mai visto, usato una sola volta: 6 nomi inventati nuovi, 24 documenti nuovi mescolati ad altri 71 (95 in tutto); 348 domande con risposta nei documenti, in italiano, inglese e tedesco. Criterio fissato prima: almeno 90% al primo colpo, non piu di 3 punti sotto la versione col nome indicato, almeno 5 punti sopra il riferimento.",
+  "risultati": {
+    "nome_trovato_da_solo": {
+      "giusti_al_primo_colpo": 335,
+      "su": 348
+    },
+    "nome_indicato": {
+      "giusti_al_primo_colpo": 334,
+      "su": 348
+    },
+    "riferimento_semplice": {
+      "giusti_al_primo_colpo": 165,
+      "su": 348
+    }
+  },
+  "riconoscimento_di_chi_si_parla": {
+    "giusti": 504,
+    "su": 504,
+    "in_piu": 0,
+    "mancati": 0
+  },
+  "per_lingua_nome_trovato_da_solo": {
+    "italiano": [
+      112,
+      116
+    ],
+    "inglese": [
+      114,
+      116
+    ],
+    "tedesco": [
+      109,
+      116
+    ]
+  },
+  "stato": "VERIFICATO: soglie del criterio passate. Un controllo automatico interno dei tempi aveva un errore di nomi ed e stato verificato a parte con le stesse regole.",
+  "limiti": [
+    "Di quale nome parla ogni documento e dichiarato quando il documento entra in memoria.",
+    "Nomi e documenti inventati; documenti reali di un cliente NON MISURATI.",
+    "Argomenti gia presenti negli esempi di studio; argomenti nuovi NON MISURATI.",
+    "Esame diverso dal precedente: i numeri non si confrontano fra i due esami."
+  ]
+}

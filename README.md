@@ -42,6 +42,16 @@ Per lingua: italiano 113/116, inglese 114/116, tedesco 100/116 (il punto piu deb
 
 **Limiti:** il nome di chi si parla nella domanda era indicato al sistema; trovarlo da solo e la prova in corso. Nomi e documenti inventati; documenti reali di un cliente NON MISURATI. Gli argomenti chiesti erano gia presenti negli esempi di studio. Esame piccolo, nessun confronto diretto con altri modelli su questa prova. [Dati selezionati](results/fonte-giusta-2026-12-03.json).
 
+**Aggiornamento, stesso giorno: il nome lo trova da solo.** Nella prova sopra il nome di chi si parla era indicato al sistema. Ora il sistema lo riconosce da solo nella domanda. Secondo esame nuovo, mai visto, usato una sola volta (6 nomi nuovi, 95 documenti, 348 domande in tre lingue):
+
+| Metodo, stesso esame | Documento giusto al primo colpo | Stato |
+|---|---:|---|
+| Nostra tecnologia, nome trovato da solo | 335/348 | VERIFICATO, criterio passato |
+| Nostra tecnologia, nome indicato | 334/348 | riferimento |
+| Metodo semplice di riferimento | 165/348 | riferimento |
+
+Di chi si parla: riconosciuto giusto in 504 casi su 504, senza nomi in piu. Per lingua: italiano 112/116, inglese 114/116, tedesco 109/116. Un controllo automatico interno dei tempi aveva un errore di nomi: e stato verificato a parte con le stesse regole, nei limiti. Limite: il nome di cui parla ogni documento e dichiarato quando il documento entra in memoria. I numeri dei due esami non si confrontano fra loro. [Dati selezionati](results/fonte-giusta-nome-2026-12-03.json).
+
 ## Novita — 29 novembre 2026: un modello che impara i documenti del cliente
 
 **Obiettivo.** Il cliente inserisce i suoi documenti e il modello li impara: li ricorda, li collega, dice quando una risposta non c'e, e migliora man mano che riceve documenti nuovi. Prima dai documenti, poi dalla ricerca web, fino a evolversi da solo.
