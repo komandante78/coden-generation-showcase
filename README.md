@@ -9,12 +9,38 @@ Un progetto AI in sviluppo per cercare informazioni, creare soluzioni, verificar
 
 **Prototipo proprietario · Sviluppo privato · Vetrina pubblica**
 
-[Modello che impara](#novita--29-novembre-2026-un-modello-che-impara-i-documenti-del-cliente) · [Capacita e stato](docs/STATO.md) · [Tecnologie](docs/TECNOLOGIE.md) · [Risultati e metodo](docs/METODOLOGIA.md) · [Roadmap](docs/ROADMAP.md)
+[Documento giusto](#novita--3-dicembre-2026-trovare-il-documento-giusto) · [Modello che impara](#novita--29-novembre-2026-un-modello-che-impara-i-documenti-del-cliente) · [Capacita e stato](docs/STATO.md) · [Tecnologie](docs/TECNOLOGIE.md) · [Risultati e metodo](docs/METODOLOGIA.md) · [Roadmap](docs/ROADMAP.md)
 </div>
 
 ## Cosa vuole diventare
 
 Un ambiente di lavoro per PC e server che comprende un obiettivo, organizza il lavoro, cerca informazioni, crea, verifica e corregge entro i limiti scelti dall'utente. Modelli e risorse devono essere sostituibili in base al dispositivo e alle esigenze. L'obiettivo comprende memoria di progetto e riuso delle esperienze, oltre la cronologia di una chat.
+
+## Novita — 3 dicembre 2026: trovare il documento giusto
+
+**Obiettivo.** Quando il cliente fa una domanda, il modello deve capire di chi si parla e scegliere, fra tutti i documenti che ha imparato, quello che contiene la risposta.
+
+**Come funziona, in breve.**
+
+1. Il modello legge i documenti una volta. La nostra tecnologia scrive una memoria dei nomi, calcolata direttamente, senza un addestramento lungo.
+2. Alla domanda, un primo passo veloce riconosce di chi si parla e restringe i candidati.
+3. Un secondo passo rilegge con attenzione la domanda insieme ai pochi documenti rimasti e sceglie il migliore.
+
+L'idea di "cercare veloce, poi rileggere con attenzione" e pubblica; qui e rifatta con la nostra tecnologia. I pesi originali del modello di base non cambiano. Dettagli di metodo e codice restano privati.
+
+**Risultati misurati** (esame nuovo mai visto, usato una sola volta: 6 nomi inventati, 24 documenti nuovi mescolati ad altri 71, 348 domande in italiano, inglese e tedesco; criterio fissato prima dei numeri):
+
+![Trovare il documento giusto](assets/fonte-giusta.svg)
+
+| Metodo, stesso esame | Documento giusto al primo colpo | Stato |
+|---|---:|---|
+| Nostra tecnologia | 327/348 (94%) | VERIFICATO, criterio passato |
+| Metodo semplice di riferimento | 153/348 (44%) | riferimento |
+| Solo le parole del nome | 63/348 (18%) | riferimento |
+
+Per lingua: italiano 113/116, inglese 114/116, tedesco 100/116 (il punto piu debole). Due tentativi precedenti, con un altro modo di riconoscere i nomi, sono FALLITI al criterio e restano conservati.
+
+**Limiti:** il nome di chi si parla nella domanda era indicato al sistema; trovarlo da solo e la prova in corso. Nomi e documenti inventati; documenti reali di un cliente NON MISURATI. Gli argomenti chiesti erano gia presenti negli esempi di studio. Esame piccolo, nessun confronto diretto con altri modelli su questa prova. [Dati selezionati](results/fonte-giusta-2026-12-03.json).
 
 ## Novita — 29 novembre 2026: un modello che impara i documenti del cliente
 
@@ -43,6 +69,12 @@ Le tappe sono fisse: memoria dei documenti, router con "non lo so", esperti che 
 ![Cosa aggiunge il router](assets/modello-tipi.svg)
 
 Il router non ha tolto nessuna risposta giusta e non ha mai detto "non lo so" su una domanda che aveva risposta. La soglia di "non lo so" era troppo prudente: e stata corretta usando solo i dati di studio, e un nuovo esame mai visto e in corso. Fino al suo esito il router resta **non promosso**.
+
+**Aggiornamento 1 dicembre 2026: router promosso.** Sull'esame D, nuovo e mai visto, il router passa il criterio: 38/50 contro 23/50 della sola memoria, "non lo so" giusto 9/10 e mai detto a torto, due fatti uniti 6/10, test generale interno 44/50 senza cali. Per unire due fatti servono ancora passi guidati esterni alla rete: e uno strumento, non ancora una capacita del modello. L'esame C non e stato completato (NON MISURATO).
+
+![Router su esame nuovo](assets/router-esame-d.svg)
+
+[Dati selezionati](results/router-esame-d-2026-12-01.json).
 
 **Confronto con altri modelli.** Il nostro modello parte dalla base piu forte nella sua dimensione. I numeri sotto sono pubblicati da terzi per la base: il nostro modello non e misurato su questi test pubblici.
 

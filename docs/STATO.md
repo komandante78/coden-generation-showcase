@@ -1,6 +1,6 @@
 # Capacita e stato
 
-Aggiornamento 29 novembre 2026 (righe modello); resto 18 novembre 2026. VERIFICATO significa osservato nel perimetro dichiarato; NON MISURATO non significa funzionante o fallito.
+Aggiornamento 3 dicembre 2026 (righe router e documento giusto); 29 novembre 2026 (altre righe modello); resto 18 novembre 2026. VERIFICATO significa osservato nel perimetro dichiarato; NON MISURATO non significa funzionante o fallito.
 
 | Area | Stato | Limite |
 |---|---|---|
@@ -16,7 +16,8 @@ Aggiornamento 29 novembre 2026 (righe modello); resto 18 novembre 2026. VERIFICA
 | Nuovo modello generalista proprietario | Non addestrato | Si parte da un modello pubblico gia addestrato (Qwen3.5-4B) |
 | Modello che impara documenti nuovi (memoria) | VERIFICATO su esame fresco: 26/50 contro 2/50 della base | Documenti inventati, 10 casi per tipo; documenti reali NON MISURATI |
 | Router: unire due fatti | VERIFICATO su esame fresco: 5/10 (prima 0/10) | Somme e confronti semplici |
-| Router: dire "non lo so" | FALLITO al primo esame: 6/10, richiesto 8/10; zero false astensioni | Soglia corretta su dati di studio, nuovo esame in corso |
+| Router: dire "non lo so" | FALLITO al primo esame (6/10); VERIFICATO sull'esame D: 9/10, zero false astensioni, totale 38/50 contro 23/50 | Esame C non completato (NON MISURATO); unire due fatti usa ancora passi guidati esterni |
+| Trovare il documento giusto | VERIFICATO su esame nuovo: 327/348 al primo colpo contro 153/348 del riferimento | Nome nella domanda indicato al sistema; trovarlo da solo in prova; documenti inventati |
 | Capacita generali dopo la modifica | VERIFICATO sul test interno: 44/50 prima e dopo | Test pubblici del modello modificato NON MISURATI |
 
 La precedente campagna3/4 resta FALLITA. Nuovi compiti4/4 non dimostrano un miglioramento percentuale confrontabile. Il conteggio interno648testLinux0failure0error1skip e Pyright14file0error riguarda verifiche tecniche,non la qualita generale dell'AI. Dopo la suite,solo annotazioni/cast senza effetto operativo,verificati con confronto strutturale e9test mirati;nessuna seconda suite completa.

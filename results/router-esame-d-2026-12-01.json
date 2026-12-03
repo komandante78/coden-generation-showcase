@@ -1,0 +1,30 @@
+{
+  "aggiornamento": "2026-12-01",
+  "prova": "Esame nuovo mai visto (esame D), 50 domande (10 per tipo), una corsa, usato una sola volta.",
+  "memoria": {
+    "totale": 23,
+    "diretto": 10,
+    "parafrasi": 6,
+    "altra_lingua": 7,
+    "composizione": 0,
+    "non_lo_so": 0
+  },
+  "memoria_router": {
+    "totale": 38,
+    "diretto": 10,
+    "parafrasi": 6,
+    "altra_lingua": 7,
+    "composizione": 6,
+    "non_lo_so": 9,
+    "false_astensioni": 0
+  },
+  "test_generale_interno": {
+    "memoria_router": 44,
+    "su": 50,
+    "nota": "uguale alla base"
+  },
+  "criterio": "non lo so almeno 8/10, unire due fatti almeno 5/10, al massimo 1 falso non lo so, nessun calo",
+  "stato": "VERIFICATO: criterio passato; pesi originali invariati",
+  "nota_onesta": "Per unire due fatti il sistema usa anche passi guidati esterni alla rete: e uno strumento, non ancora una capacita del modello.",
+  "esame_intermedio": "L'esame C non e stato completato: NON MISURATO."
+}

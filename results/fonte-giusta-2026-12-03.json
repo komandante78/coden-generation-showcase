@@ -1,0 +1,49 @@
+{
+  "aggiornamento": "2026-12-03",
+  "capacita": "Trovare il documento giusto per una domanda, fra molti documenti imparati",
+  "modello_base": {
+    "nome": "Qwen3.5-4B",
+    "precisione": "4 bit",
+    "pesi_originali": "invariati"
+  },
+  "prova": "Esame nuovo mai visto, usato una sola volta: 6 nomi inventati, 24 documenti nuovi mescolati ad altri 71 documenti (95 in tutto); 348 domande con risposta nei documenti, in italiano, inglese e tedesco. Criterio fissato prima dei numeri: almeno 90% al primo colpo e almeno 5 punti sopra il riferimento.",
+  "risultati": {
+    "nostro": {
+      "giusti_al_primo_colpo": 327,
+      "su": 348,
+      "nei_primi_tre": 346
+    },
+    "riferimento_semplice": {
+      "giusti_al_primo_colpo": 153,
+      "su": 348,
+      "nei_primi_tre": 239
+    },
+    "solo_parole_del_nome": {
+      "giusti_al_primo_colpo": 63,
+      "su": 348,
+      "nei_primi_tre": 258
+    }
+  },
+  "per_lingua_nostro": {
+    "italiano": [
+      113,
+      116
+    ],
+    "inglese": [
+      114,
+      116
+    ],
+    "tedesco": [
+      100,
+      116
+    ]
+  },
+  "stato": "VERIFICATO: criterio passato",
+  "tentativi_precedenti": "Due tentativi precedenti FALLITI al criterio, conservati.",
+  "limiti": [
+    "Il nome di chi si parla nella domanda era indicato al sistema; trovarlo da solo e la prova in corso.",
+    "Nomi e documenti inventati; documenti reali di un cliente NON MISURATI.",
+    "Gli argomenti chiesti erano gia presenti negli esempi di studio; argomenti nuovi NON MISURATI.",
+    "Esame piccolo; nessun confronto diretto con altri modelli su questa prova."
+  ]
+}
